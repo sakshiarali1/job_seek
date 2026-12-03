@@ -1,0 +1,21 @@
+# Personal data: never commit
+profile/original/*
+!profile/original/.gitkeep
+applications/*
+!applications/.gitkeep
+cv/build/*
+!cv/build/.gitkeep
+# leads/leads.md, tracker.md, profile/profile.md and cv/master.typ are tracked
+# as empty templates. After filling them in, keep them local with:
+#   git update-index --skip-worktree leads/leads.md tracker.md profile/profile.md cv/master.typ
+
+# Browser automation artifacts (screenshots, page snapshots, logs)
+.playwright-mcp/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
